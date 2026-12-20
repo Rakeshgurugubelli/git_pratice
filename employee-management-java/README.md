@@ -105,6 +105,7 @@ ls -lh target/
 java -jar target/employee-management-1.0.0.jar
 ```
 
+
 Keep this terminal open for the first test. In another SSH session:
 
 ```bash
@@ -121,6 +122,16 @@ keep application running in background
 
 ```bash
 nohup java -jar target/employee-management-1.0.0.jar > /var/log/applog/app.log 2>&1 &
+```
+
+```bash
+nohup	Keeps application running after terminal disconnect
+java -jar	Runs Java application
+> app.log	Saves output in log file
+2>&1	Saves errors in same log
+&	Runs in background
+Check whether Java is running
+ps aux | grep java
 ```
 
 ### 5. Access it from your browser
