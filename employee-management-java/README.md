@@ -117,6 +117,12 @@ Expected response:
 {"status":"UP"}
 ```
 
+keep application running in background
+
+```bash
+nohup java -jar target/employee-management-1.0.0.jar > /var/log/applog/app.log 2>&1 &
+```
+
 ### 5. Access it from your browser
 
 In the EC2 security group, add an inbound TCP rule for port `8080`, restricted to **your own public IP** for practice. Then visit:
